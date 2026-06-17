@@ -1,6 +1,6 @@
 {
   "name": "test-file-jumper",
-  "displayName": "Jump to Test",
+  "displayName": "Test File Jumper",
   "description": "Jump between source and test files for any naming convention — pytest, Jest, PascalCase, snake_case and more",
   "version": "1.0.0",
   "publisher": "verabravo",
