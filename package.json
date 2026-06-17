@@ -15,6 +15,7 @@
   "bugs": {
     "url": "https://github.com/verabravo/vscode-jump-to-test/issues"
   },
+  "icon": "icon.png",
   "activationEvents": ["onCommand:extension.jumpToTest"],
   "main": "./extension.js",
   "contributes": {

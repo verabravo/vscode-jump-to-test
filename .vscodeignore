@@ -2,3 +2,5 @@
 .vscode/**
 candidates.test.js
 CHANGELOG.md
+*.jpeg
+*.jpg
