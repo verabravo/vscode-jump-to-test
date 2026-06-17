@@ -1,0 +1,39 @@
+{
+  "name": "jump-to-test",
+  "displayName": "Jump to Test",
+  "description": "Jump between source and test files for any naming convention — pytest, Jest, PascalCase, snake_case and more",
+  "version": "1.0.0",
+  "publisher": "verabravo",
+  "license": "MIT",
+  "engines": { "vscode": "^1.70.0" },
+  "categories": ["Other"],
+  "keywords": ["test", "jump", "navigate", "switch", "pytest", "jest", "tdd", "python", "typescript"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/verabravo/vscode-jump-to-test"
+  },
+  "bugs": {
+    "url": "https://github.com/verabravo/vscode-jump-to-test/issues"
+  },
+  "activationEvents": ["onCommand:extension.jumpToTest"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.jumpToTest",
+        "title": "Jump to Test"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "extension.jumpToTest",
+        "key": "shift+ctrl+t",
+        "mac": "shift+cmd+t",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node candidates.test.js"
+  }
+}
