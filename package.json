@@ -1,5 +1,5 @@
 {
-  "name": "jump-to-test",
+  "name": "test-file-jumper",
   "displayName": "Jump to Test",
   "description": "Jump between source and test files for any naming convention — pytest, Jest, PascalCase, snake_case and more",
   "version": "1.0.0",
